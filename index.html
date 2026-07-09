@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Página informativa sobre cócteles">
+  <meta name="author" content="LueNM">
+  <meta name="keywords" content="coctel, bartender, barman, sabor, licorería">
+  <title>NOCTURNE</title>
+
+  <!--------- MATERIAL DE APOYO "EXTERNO" (ESTILOS) -------->
+  <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="dist/css/miestilo.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+
+<body id="nocturne">
+    <div style="background-image: url(dist/image/fondo1.png); background-attachment: fixed;">
+
+  <!----------------- HEADER & NAVEGACIÓN ---------------->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg" style="background-color:#280d49">
+      <div class="container">
+        
+        <!-- LOGO -->
+        <a class="fs-2 navbar-brand fw-bold text-white" href="index.html">
+          <img src="dist/image/logo.png" width="70" alt="Logo">OCTURNE
+        </a>        
+
+        <!----------- BOTON HAMBURGUESA --------->
+        <button class="navbar-toggler" type="button" style="background-color: #ffffff" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENÚ - BOTONES -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="fs-5 nav-item">
+              <a class="nav-link custom-link active text-white" href="#nocturne"><i class="bi bi-house-door-fill"></i> Inicio</a>
+            </li>
+            <li class="fs-5 nav-item">
+              <a class="nav-link custom-link text-white" href="#cócteles">🍸Cócteles</a>
+            </li>
+            <li class="fs-5 nav-item">
+              <a class="nav-link custom-link text-white" href="#bármans"><i class="bi bi-person-fill"></i> Bármans</a>
+            </li>
+            <li class="fs-5 nav-item">
+              <a class="nav-link custom-link text-white" href="#flair"><i class="bi bi-palette-fill"></i> Flair</a>
+            </li>
+            <li class="fs-5 nav-item">
+              <a class="nav-link custom-link text-white" target="_blank" href="https://todorecurso.wordpress.com/wp-content/uploads/2010/04/cocteles-para-todos.pdf"><i class="bi bi-download"></i> Recetario</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>  
+  </header>
+
+
+  <!---------------- frases en movimiento ---------------->
+    <div class="frases">
+      <div class="scroll-container">
+        <div class="scroll-text">
+          <span class="phrase">🍸 El arte de mezclar historias en un solo cristal 🍸</span>
+          <span class="phrase">🍸 El psicólogo de la barra que cura con sabores 🍸</span>
+          <span class="phrase">🍸 Gravedad desafiada, cócteles creados y magia en movimiento 🍸</span>
+          <span class="phrase">🍸 El alma clásica que domina el templo de la noche 🍸</span>
+          <span class="phrase">🍸 Un buen cóctel es arte líquido que se saborea despacio 🍸</span>
+          <span class="phrase">🍸 La vida es corta; exige siempre un cóctel bien equilibrado 🍸</span>
+          <span class="phrase">🍸 Detrás de cada gran trago hay una historia que merece ser contada 🍸</span>
+          <span class="phrase">🍸 El cóctel perfecto no solo se bebe, se recuerda 🍸</span>
+          <span class="phrase">🍸 Mezclar bien es ciencia; servir con alma es pura magia 🍸</span>
+        </div>
+      </div>
+    </div>
+
+
+  <!----------------- CONTENIDO PRINCIPAL ---------------->
+  <main>
+
+
+    <!--------------- SECCIÓN BIENVENIDA ----------------->
+    <section class="py-4">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <span class="fs-5 badge text-white">BIENVENIDO</span>
+              <hr>
+
+            <div class="my-4">
+              <h2 class="display-1 fw-black lh-1 text-uppercase m-0" style="font-family: 'Impact', 'Arial Black', sans-serif; letter-spacing: -1px;">
+                <span style="color: #20e761">NOCTURNE</span><br>
+                <span class="text-white">donde el pasado</span><br>
+                <span class="text-white">encuentra su mejor trago</span>
+              </h2>
+            </div>
+              <h1 class="display-5 text-white fw-bold mt-5">HISTORIA</h1>
+              <p class="fs-5 text-white">El origen exacto de la coctelería es difuso, pero sus antecedentes datan de las antiguas mezclas medicinales de Hipócrates. El término "cocktail" (cola de gallo) apareció impreso por primera vez en Estados Unidos en 1803 y fue definido oficialmente en 1806 como una mezcla de licores, azúcar, agua y amargos.</p>
+        </div>
+
+
+          <!--------------- CARRUSEL ----------->
+          <div class="col-12 col-lg-6" data-aos="fade-left">
+            <div id="micarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#micarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#micarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#micarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              
+              <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                  <img src="dist/image/carrusel1.png" class="d-block w-100" alt="carrusel1">
+                  <div class="carousel-caption d-none d-md-block carousel-caption-text" style="background-color:#280a4386">
+                    <h5>El arte detrás de la barra</h5>
+                    <p>Cada coctel es una obra de arte líquida diseñada para despertar tus sentidos.</p>
+                  </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                  <img src="dist/image/carrusel2.png" class="d-block w-100" alt="carrusel2">
+                  <div class="carousel-caption d-none d-md-block carousel-caption-text" style="background-color:#280a4386">
+                    <h5>La magia del sabor</h5>
+                    <p>El equilibrio perfecto entre licores e ingredientes frescos define la verdadera alquimia de un bar.</p>
+                  </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <img src="dist/image/carrusel3.png" class="d-block w-100" alt="carrusel3">
+                  <div class="carousel-caption d-none d-md-block carousel-caption-text" style="background-color:#280a4386">
+                    <h5>Una experiencia compartida</h5>
+                    <p>Ven por el coctel de autor y quédate por la atmósfera vibrante de nuestra noche.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Controles del Carrusel -->
+              <button class="carousel-control-prev" type="button" data-bs-target="#micarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#micarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!---------------- SECCIÓN CÓCTELES ------------------>
+    <section id="cócteles" data-aos="fade-up" data-aos-duration="500">
+      <div class="container">
+        <h5 class="display-5 fw-bold py-4 text-center" style="color: #20e761">
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+          CÓCTELES
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+        </h5>
+        <div class="row g-4">
+
+          <!-- Cóctel 1: Old Fashioned -->
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100">                
+              <img src="dist/image/cócteles/old_fashioned.png" class="card-img-top" alt="Old Fashioned">
+              <div class="card-body">
+                <h4 class="card-title text-center fw-bold text-black">Old Fashioned</h4>
+                <p class="text-center">El Old Fashioned es considerado el padre de la coctelería moderna y destaca por su perfecta armonía entre el carácter del whisky, el dulzor del azúcar y el toque herbal de los amargos.</p>
+                <p class="text-end">
+                  <span class="badge text-bg-secondary">Whisky</span>
+                </p>
+                <button class="btn btn-black w-100 text-white fw-bold" style="background-color:#2f1e72e1" data-bs-toggle="modal" data-bs-target="#modalcoctel1"><i class="bi bi-eye"></i> Receta</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cóctel 2: Mojito -->
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100">
+              <img src="dist/image/cócteles/mojito.png" class="card-img-top" alt="Mojito">
+              <div class="card-body">
+                <h4 class="card-title text-center fw-bold text-black">Mojito</h4>
+                <p class="card-text text-center">El Mojito es un célebre cóctel de origen cubano elaborado tradicionalmente a base de ron blanco, hierbabuena fresca, azúcar, zumo de lima y agua con gas. Ideal para el verano.</p>
+                <p class="text-end">
+                  <span class="badge text-bg-secondary">Ron blanco</span>
+                </p>
+                <button class="btn btn-black w-100 text-white fw-bold" style="background-color:#2f1e72e1" data-bs-toggle="modal" data-bs-target="#modalcoctel2"><i class="bi bi-eye"></i> Receta</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cóctel 3: Monaco -->
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100">
+              <img src="dist/image/cócteles/monaco.png" class="card-img-top" alt="Mónaco">
+              <div class="card-body">
+                <h4 class="card-title text-center fw-bold text-black">Monaco</h4>
+                <p class="card-text text-center">El Mónaco es un cóctel tradicional francés muy refrescante elaborado a base de cerveza rubia, limonada carbonatada y un toque de jarabe de granadina. Muy vistoso.</p>
+                <p class="text-end">
+                  <span class="badge text-bg-secondary">Cerveza</span>
+                <hr>
+                </p>
+                <button class="btn btn-black w-100 text-white fw-bold" style="background-color:#2f1e72e1" data-bs-toggle="modal" data-bs-target="#modalcoctel3"><i class="bi bi-eye"></i> Receta</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cóctel 4: Margarita -->
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100">
+              <img src="dist/image/cócteles/margarita.png" class="card-img-top" alt="Margarita">
+              <div class="card-body">
+                <h4 class="card-title text-center fw-bold text-black">Margarita</h4>
+                <p class="card-text text-center">El Margarita es el cóctel mexicano más famoso del mundo, elaborado a base de tequila, licor de naranja y zumo de lima fresco, servido tradicionalmente con el borde escarchado de sal.</p>
+                <p class="text-end">
+                  <span class="badge text-bg-secondary">Tequila</span>
+                  <hr>
+                </p>
+                <button class="btn btn-black w-100 text-white fw-bold" style="background-color:#2f1e72e1" data-bs-toggle="modal" data-bs-target="#modalcoctel4"><i class="bi bi-eye"></i> Receta</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!----------------- SECCIÓN: BÁRMANS ----------------->
+    <section id="bármans" style="background: linear-gradient(to right, #250a3c, #000000); padding: 2rem 0;">
+      <h5 class="display-5 fw-bold py-4 text-center" data-aos="fade-up" style="color: #20e761">
+        <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+        BÁRMANS RECONOCIDOS
+        <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+      </h5>
+      <div class="container">
+        <div class="row g-4">
+          
+          <!-- Barman 1 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <img src="dist/image/bármans/barman1.png" alt="Alex Kratena">
+                  <h5 class="mt-2">Alex Kratena</h5>
+                  <span class="badge bg-secondary">República Checa</span>
+                </div>
+                <div class="flip-card-back">
+                  <h5>Alex Kratena</h5>
+                  <p>Pionero de la coctelería moderna, conocido por su enfoque técnico y su bar Artesian en Londres.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Barman 2 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <img src="dist/image/bármans/barman2.png" alt="Dale DeGroff">
+                  <h5 class="mt-2">Dale DeGroff</h5>
+                  <span class="badge bg-secondary">EE.UU</span>
+                </div>
+                <div class="flip-card-back">
+                  <h5>Dale DeGroff</h5>
+                  <p>El "rey de los cócteles", revitalizó la coctelería clásica con su libro "The Craft of the Cocktail".</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Barman 3 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <img src="dist/image/bármans/barman3.png" alt="Felice Capasso">
+                  <h5 class="mt-2">Felice Capasso</h5>
+                  <span class="badge bg-secondary">Noruega</span>
+                </div>
+                <div class="flip-card-back">
+                  <h5>Felice Capasso</h5>
+                  <p>Maestro del flair y embajador de la coctelería italiana, famoso por su carisma y técnica.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Barman 4 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <img src="dist/image/bármans/barman4.png" alt="Joel Chirinos">
+                  <h5 class="mt-2">Joel Chirinos</h5>
+                  <span class="badge bg-secondary">Perú</span>
+                </div>
+                <div class="flip-card-back">
+                  <h5>Joel Chirinos</h5>
+                  <p>Embajador de la coctelería latinoamericana, destaca por su innovación con ingredientes andinos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!------------------- SECCIÓN FLAIR ------------------>
+    <section id="flair">
+      <h5 class="display-5 fw-bold py-4 text-center" style="color: #20e761">
+        <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div> 
+        EL ARTE DEL FLAIR 
+        <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+      </h5>
+
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 col-lg-6">
+            <p class="fs-5 text-white text-center ms-5" data-aos="fade-right">
+              El Flairtending es una disciplina que combina la coctelería con el espectáculo, donde los bartenders utilizan acrobacias, lanzamientos y giros de botellas o utensilios para preparar bebidas. Nació como una forma innovadora de entretener a los clientes.
+            </p>
+            <hr>              
+          </div>
+          <div class="col-12 col-lg-6" data-aos="fade-left">
+            <iframe style="border-radius: 15px;" width= "100%" height="350" src="https://www.youtube.com/embed/KRNBLQYTwz4" title="Cuba Libre &amp; Mojito World&#39;s Best Bartender" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!----------------- SECCIÓN ESTADÍSTICAS ------------->
+    <section class="estadistica-seccion" data-aos="fade-up">
+      <div class="container">
+        <h5 class="display-5 fw-bold py-4 text-center" style="color: #20e761">
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+          NOCTURNE EN CIFRAS
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+        </h5>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="estadistica-item text-center">
+              <div class="estadistica-numero" data-count="150">0</div>
+              <div class="estadistica-label">Cócteles Únicos</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="estadistica-item text-center">
+              <div class="estadistica-numero" data-count="25">0</div>
+              <div class="estadistica-label">Bármans Reconocidos</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="estadistica-item text-center">
+              <div class="estadistica-numero" data-count="12">0</div>
+              <div class="estadistica-label">Premios Internacionales</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!------------------ SECCIÓN: CONTACTO --------------->
+    <section class="contact-section" data-aos="fade-up">
+      <div class="container">
+        <h5 class="display-5 fw-bold py-4 text-center" style="color: #20e761">
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+          CONTACTO
+          <div class="spinner-border text-info"><span class="visually-hidden">Loading...</span></div>
+        </h5>
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="Nombre">
+                </div>
+                <div class="col-md-6">
+                  <input type="email" class="form-control" placeholder="Email">
+                </div>
+                <div class="col-12">
+                  <textarea class="form-control" rows="4" placeholder="Mensaje"></textarea>
+                </div>
+                <div class="col-12 text-center mb-4">
+                  <button type="submit" class="btn btn-enviar"><i class="bi bi-send me-2"></i>Enviar</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!------------------- FOOTER (PIE DE PÁGINA) ----------->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center" style="background-color: #1e073e; border-radius: 15px; border: 3px solid rgba(255, 255, 255, 0.562);">
+        
+        <!-- LOGO FOOTER -->
+        <div class="col-12 col-md-4 text-center text-md-start">
+          <a class="fs-3 navbar-brand fw-bold text-white" href="/index.html">
+            <img src="dist/image/logo.png" width="70" alt="Logo">OCTURNE
+          </a>
+        </div>
+        
+        <!-------------------- REDES -------------- -->
+        <div class="col-12 col-md-4 text-center">
+          <div class="social-icons">
+            <a href="https://www.instagram.com/" style="color: #ffffff;" target="_blank" class="me-2"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/" style="color: #ffffff;" target="_blank" class="me-2"><i class="bi bi-facebook"></i></a>
+            <a href="https://web.whatsapp.com/" style="color: #ffffff;" target="_blank" class="me-2"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.youtube.com/" style="color: #ffffff;" target="_blank"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        
+        <!-- frases pie de página -->
+        <div class="col-12 col-md-4 text-center text-md-end">
+          <a href="#" class="me-3 text-white">Preguntas frecuentes</a>
+          <a href="#" class="text-white">Política de privacidad</a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!------------------ MODALS (RECETAS) ------>
+
+  <!-- Modal 1: Old Fashioned -->
+  <div class="modal fade" id="modalcoctel1" tabindex="-1" aria-labelledby="modalcoctel1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="modalcoctel1Label">Old Fashioned</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="background-color:#0861bf3d">
+          <strong>Ingredientes clásicos:</strong><br>
+          - 60 ml (2 oz) de whisky Bourbon o de centeno (Rye).<br>
+          - 1 terrón de azúcar.<br>
+          - 2 o 3 golpes (dashes) de amargo de Angostura.<br>
+          - 1 chorrito de agua fría o soda.<br>
+          - 1 cubo grande de hielo.<br>
+          - Piel de naranja para decorar.<br><br>
+          
+          <strong>Preparación:</strong><br>
+          - <b>Saturar:</b> Coloca el azúcar en el vaso y vierte la Angostura.<br>
+          - <b>Disolver:</b> Agrega un chorrito de agua y machaca el azúcar.<br>
+          - <b>Servir:</b> Añade hielo y vierte el whisky.<br>
+          - <b>Mezclar:</b> Remueve suavemente por 15 segundos.<br>
+          - <b>Decorar:</b> Exprime una piel de naranja sobre el vaso.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background-color:#481b74">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Mojito -->
+  <div class="modal fade" id="modalcoctel2" tabindex="-1" aria-labelledby="modalcoctel2Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="modalcoctel2Label">Mojito</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="background-color:#0861bf3d">
+          <strong>Ingredientes clásicos:</strong><br>
+          - Ron blanco: 50 ml.<br>
+          - Jugo de lima: 25 ml.<br>
+          - Hierbabuena fresca: de 8 a 10 hojas.<br>
+          - Azúcar: 2 cucharaditas.<br>
+          - Agua con gas (soda): para completar.<br>
+          - Hielo picado.<br><br>
+          
+          <strong>Preparación:</strong><br>
+          - <b>Base:</b> Coloca la hierbabuena, el azúcar y la lima en el vaso.<br>
+          - <b>Macerar:</b> Presiona suavemente sin destrozar las hojas.<br>
+          - <b>Ron:</b> Vierte el ron blanco y remueve para disolver el azúcar.<br>
+          - <b>Hielo:</b> Llena con hielo y completa con soda.<br>
+          - <b>Final:</b> Integra todo de abajo hacia arriba.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background-color:#481b74">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Monaco -->
+  <div class="modal fade" id="modalcoctel3" tabindex="-1" aria-labelledby="modalcoctel3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="modalcoctel3Label">Monaco</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="background-color:#0861bf3d">
+          <strong>Ingredientes clásicos:</strong><br>
+          - 150 ml de cerveza lager o clara.<br>
+          - 150 ml de refresco de limón.<br>
+          - 15 ml a 20 ml de jarabe de granadina.<br>
+          - Hielo al gusto.<br><br>
+          
+          <strong>Preparación:</strong><br>
+          - Añade cubos de hielo en un vaso alto.<br>
+          - Vierte la granadina en el fondo del vaso.<br>
+          - Agrega el refresco de limón despacio.<br>
+          - Completa con la cerveza para lograr el efecto por capas.<br>
+          - Decora y remueve antes de beber.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background-color:#481b74">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: Margarita -->
+  <div class="modal fade" id="modalcoctel4" tabindex="-1" aria-labelledby="modalcoctel4Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="modalcoctel4Label">Margarita</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" style="background-color:#0861bf3d">
+          <strong>Ingredientes clásicos:</strong><br>
+          - 45 ml a 60 ml de tequila blanco.<br>
+          - 30 ml de licor de naranja (Triple Sec o Cointreau).<br>
+          - 20 ml a 30 ml de jugo de lima fresco.<br>
+          - Hielo en cubos.<br>
+          - Sal para el borde.<br>
+          - Rodaja de lima para decorar.<br><br>
+          
+          <strong>Preparación:</strong><br>
+          - <b>Escarchar:</b> Pasa lima por el borde del vaso y únelo a la sal.<br>
+          - <b>Mezclar:</b> Agrega tequila, licor de naranja y jugo de lima en la coctelera.<br>
+          - <b>Agitar:</b> Llena con hielo y agita fuertemente por 15 segundos.<br>
+          - <b>Servir:</b> Cuela el contenido en tu vaso con hielo fresco.<br>
+          - <b>Decorar:</b> Agrega la rodaja de lima al borde.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background-color:#481b74">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!------------------- SCRIPTS ------------------>
+  <script src="dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Animaciones scroll AOS
+    AOS.init();
+  </script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOCTURNE - La mejor experiencia en coctelería">
+  <meta name="author" content="LueNM">
+  <title>NOCTURNE | Cócteles de Autor</title>
+
+  <link href="/https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <link href="/https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="/https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/dist/css/miestilo.css">
+</head>
+
+<body id="nocturne">
+  <div class="main-background">
+
+    <header class="sticky-top shadow-sm glass-nav">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+          
+          <a class="fs-2 navbar-brand fw-bold text-white font-playfair" href="../index.html">
+            <img src="/dist/image/logo(black).png" width="60" alt="Logo" class="d-inline-block align-text-center me-2 img-fallback">NOCTURNE
+          </a>        
+
+          <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto font-poppins">
+              <li class="nav-item fs-6 mx-2">
+                <a class="nav-link custom-link active" href="#nocturne"><i class="bi bi-house-door-fill"></i> Inicio</a>
+              </li>
+              <li class="nav-item fs-6 mx-2">
+                <a class="nav-link custom-link" href="#cócteles"><i class="bi bi-glass-martini"></i> Cócteles</a>
+              </li>
+              <li class="nav-item fs-6 mx-2">
+                <a class="nav-link custom-link" href="#bármans"><i class="bi bi-person-fill"></i> Bármans</a>
+              </li>
+              <li class="nav-item fs-6 mx-2">
+                <a class="nav-link custom-link" href="#flair"><i class="bi bi-stars"></i> Flair</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>  
+    </header>
+
+    <section id="cócteles" class="py-5" data-aos="fade-up" data-aos-duration="800">
+      <div class="container mt-4">
+        
+        <div class="text-center mb-5">
+          <h2 class="display-4 text-white fw-bold font-playfair titulo-brillo">NUESTRA CARTA</h2>
+          <p class="text-light font-poppins">Descubre la armonía perfecta en cada copa.</p>
+          <hr class="w-25 mx-auto border-light opacity-50">
+        </div>
+
+        <div class="row g-4 font-poppins">
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">                
+              <img src="/dist/image/cócteles/old_fashioned.png" class="card-img-top img-fallback" alt="Old Fashioned">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Old Fashioned</h4>
+                <p class="text-center flex-grow-1 small opacity-75">El padre de la coctelería moderna. Armonía entre whisky, dulzor y amargos herbales.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Whisky</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto" data-bs-toggle="modal" data-bs-target="#modalcoctel1"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/mojito.png" class="card-img-top img-fallback" alt="Mojito">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Mojito</h4>
+                <p class="text-center flex-grow-1 small opacity-75">Célebre cóctel cubano de ron blanco, hierbabuena fresca, azúcar y lima. Pura frescura.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Ron Blanco</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/monaco.png" class="card-img-top img-fallback" alt="Mónaco">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Mónaco</h4>
+                <p class="text-center flex-grow-1 small opacity-75">Tradicional francés refrescante a base de cerveza rubia, limonada y granadina.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Cerveza</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/margarita.png" class="card-img-top img-fallback" alt="Margarita">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Margarita</h4>
+                <p class="text-center flex-grow-1 small opacity-75">El orgullo mexicano con tequila, licor de naranja, lima fresca y borde escarchado.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Tequila</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/pina_colada.png" class="card-img-top img-fallback" alt="Piña Colada">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Piña Colada</h4>
+                <p class="text-center flex-grow-1 small opacity-75">El paraíso en una copa. Ron blanco, crema de coco y jugo de piña natural.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Ron Blanco</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/cosmopolitan.png" class="card-img-top img-fallback" alt="Cosmopolitan">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Cosmopolitan</h4>
+                <p class="text-center flex-grow-1 small opacity-75">Elegancia pura. Vodka cítrico, licor de naranja, jugo de arándanos y lima.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Vodka</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/negroni.png" class="card-img-top img-fallback" alt="Negroni">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Negroni</h4>
+                <p class="text-center flex-grow-1 small opacity-75">Un clásico italiano inolvidable. Partes iguales de ginebra, vermut rojo y Campari.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Ginebra</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="card h-100 premium-card">
+              <img src="dist/image/cócteles/martini.png" class="card-img-top img-fallback" alt="Dry Martini">
+              <div class="card-body d-flex flex-column text-white">
+                <h4 class="card-title text-center fw-bold font-playfair text-gold">Dry Martini</h4>
+                <p class="text-center flex-grow-1 small opacity-75">El rey de los cócteles. Ginebra seca, un toque de vermut y su icónica aceituna.</p>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge badge-gold">Ginebra</span>
+                </div>
+                <button class="btn btn-premium w-100 mt-auto"><i class="bi bi-eye me-1"></i> Descubrir</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+        <div class="text-center mt-5 mb-3">
+            <a href="ver_cocteles.html" target="_blank" class="btn btn-outline-light px-5 py-2 font-poppins rounded-pill letter-spacing-1">VER CARTA COMPLETA</a>
+        </div>
+      </div>
+    </section>
+
+  </div> <div class="modal fade font-poppins" id="modalcoctel1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content premium-modal">
+        <div class="modal-header border-bottom-0">
+          <h5 class="modal-title font-playfair text-gold fs-3">Old Fashioned</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-white">
+          <p class="mb-4">Un clásico atemporal que requiere paciencia y respeto por los ingredientes.</p>
+          <h6 class="text-gold border-bottom border-secondary pb-2">Ingredientes</h6>
+          <ul class="list-unstyled opacity-75 mb-4">
+              <li><i class="bi bi-droplet-half text-gold me-2"></i> 60 ml de Whisky (Bourbon)</li>
+              <li><i class="bi bi-droplet-half text-gold me-2"></i> 1 terrón de azúcar</li>
+              <li><i class="bi bi-droplet-half text-gold me-2"></i> 3 gotas de Angostura bitters</li>
+              <li><i class="bi bi-droplet-half text-gold me-2"></i> Cáscara de naranja</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script> AOS.init(); </script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+:root{
+    --color-black: rgb(0, 0, 0);
+    --font-size-titulos: 30px;
+}
+
+/***** suavizar la animación cuando se eleve el elemento del menu *****/
+.navbar-nav .custom-link {
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+/***** Efecto con cursor (MENÚ)*****/
+.navbar-nav .custom-link:hover {
+  color: #06d04a !important;
+  text-shadow: 0 0 10px rgb(0, 255, 4);
+  transform: translateY(-2px); 
+}
+
+/***** BODY *****/
+.body {
+background: linear-gradient(to right, #000000, #250a3c) !important;
+}
+
+.badge{ /***** BOTÓN BIENVENIDOS *****/
+    background-color:#380374;
+    border-radius:5px;
+    border: 3px solid #6b4fbe;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 025)
+
+}
+/**** ESQUINAS IMÁGENES CARRUSEL *****/
+.carousel-inner{ 
+    border-radius:15px;
+    border: 3px solid #06d04a ;
+}
+
+
+/******SECCION CÓCTELES******/
+
+.card {
+    background-color: #e0def9fe;
+    transition: transform 0.5s ease;
+    background-color: 0.5s ease;
+}
+
+
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    background-color:#d4fcdf;
+}
+
+/******SECCION BÁRMANS******/
+
+/***** efecto 3d *****/
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 320px;
+    perspective: 1000px;
+    margin-bottom: 24px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+    transform-style: preserve-3d;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 16px;
+    background: #fff;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.flip-card-front {
+    background: #f8f9fa;
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.flip-card-back {
+    background: #2f1e72e1;
+    color: #fff;
+    transform: rotateY(180deg);
+    padding: 24px;
+}
+
+/* ===== ESTADÍSTICAS ===== */
+.estadistica-seccion {
+    background: linear-gradient(to left, #250a3c, #000000);
+    padding: 48px 0;
+}
+
+.estadistica-item {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 32px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.estadistica-item:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.estadistica-numero {
+    font-size: 48px;
+    font-weight: 800;
+    color: #a78bfa;
+}
+
+.estadistica-label {
+    color: #ccc;
+    font-size: 17px;
+}
+
+/* ===== CONTACTO ===== */
+
+.contact-section .form-control {
+    background: rgba(50, 50, 50, 0.412);
+    border: 3px solid rgba(114, 168, 255, 0.562);
+    color: #ffffff;
+}
+
+.contact-section .form-control::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.contact-section .form-control:focus {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #125cdc;
+    box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.25);
+}
+  /***** BOTON ENVIAR *****/
+.contact-section .btn-enviar {
+    background: #2f1e72e1;
+    color: #fff;
+    font-weight: bold;
+    padding: 12px 40px;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.contact-section .btn-enviar:hover {
+    background: #4a2b9e;
+    transform: scale(1.05);
+}
+
+/****** FRASES ANIMADAS ******/
+
+.frases {
+    width: 100%;
+    overflow: hidden;
+    background-color: #221e6c;
+    color: #ecf0f1;
+    padding: 15px 0;
+    position: relative;
+    white-space: nowrap;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.frases .scroll-container {
+    display: inline-block;
+    padding-left: 100%;
+}
+
+/* El texto que se va a animar */
+.frases .scroll-text {
+    display: inline-block;
+    font-size: 19px;
+    font-weight: bold;
+    animation: scrollRightToLeft 40s linear infinite;
+}
+
+.frases .phrase {
+    margin: 0 120px;
+}
+
+/**** DIFINICION DE LA ANIMACIÓN DE LAS FRASS ****/
+@keyframes scrollRightToLeft {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
